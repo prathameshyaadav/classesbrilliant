@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brilliant Science Academy | Building Future Toppers</title>
+    <meta name="description" content="Brilliant Science Academy is a premier coaching institute for Class 9th to 12th students, specializing in JEE, NEET, and MHT-CET coaching under the expert guidance of Awanish Sir.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+    <canvas id="particleCanvas"></canvas>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="logo.png" alt="Brilliant Science Academy Logo" id="mainLogo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#toppers">Toppers</a></li>
+                <li><a href="#teachers">Faculty</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" class="btn-login" id="loginBtn">Student Login</a></li>
+            </ul>
+            <div class="theme-toggle" id="themeToggle">
+                <span class="sun-icon">☀️</span>
+                <span class="moon-icon">🌙</span>
+                <div class="toggle-ball"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section 1: Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="floating-assets">
+                <div class="asset atom">⚛️</div>
+                <div class="asset formula">E=mc²</div>
+                <div class="asset flask">🧪</div>
+            </div>
+            <div class="hero-content">
+                <h1 class="glow-text">BRILLIANT SCIENCE ACADEMY</h1>
+                <h2 class="hero-subheading">"Building Future Toppers in Science and Competitive Exams"</h2>
+                <p class="hero-intro">Brilliant Science Academy is a premier coaching institute dedicated to providing high-quality education for students from Class 9th to Class 12th. Under the expert guidance of Awanish Sir, the academy focuses on building strong conceptual understanding in Physics, Chemistry, and Mathematics while preparing students for competitive exams like JEE, NEET, and MHT-CET.</p>
+                <div class="hero-tagline">"Your Journey to Academic Excellence Starts Here."</div>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn primary">Enroll Now</a>
+                    <a href="#contact" class="btn secondary">Contact Us</a>
+                    <a href="#toppers" class="btn accent">View Results</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: About the Institute -->
+        <section id="about" class="about reveal">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <span class="section-badge">About Us</span>
+                        <h2>About Brilliant Science Academy</h2>
+                        <p>Our mission is to transform average students into confident achievers through disciplined learning and mentorship. We provide a learning environment that defies the gravity of traditional education, focusing on deep roots and high peaks.</p>
+                        <ul class="focus-list">
+                            <li><i class="fas fa-check-circle"></i> Conceptual clarity</li>
+                            <li><i class="fas fa-check-circle"></i> Regular tests</li>
+                            <li><i class="fas fa-check-circle"></i> Personal guidance</li>
+                            <li><i class="fas fa-check-circle"></i> Small batch sizes</li>
+                            <li><i class="fas fa-check-circle"></i> Doubt-solving sessions</li>
+                        </ul>
+                    </div>
+                    <div class="about-quote-box">
+                        <div class="quote-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"Education is not just about passing exams; it is about understanding concepts deeply and building the confidence to solve any problem. At Brilliant Science Academy, we guide students step by step towards academic excellence."</p>
+                            <span class="quote-author">— Awanish Sir</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Why Choose BSA (Moved up for better flow) -->
+        <section id="why-us" class="why-us reveal">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-badge">Our Strengths</span>
+                    <h2>Why Choose Brilliant Science Academy</h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="f-icon"><i class="fas fa-user-tie"></i></div>
+                        <h4>Experienced Faculty</h4>
+                        <p>Learn from masters of the subject who specialize in simplifying complexity.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="f-icon"><i class="fas fa-lightbulb"></i></div>
+                        <h4>Conceptual Teaching</h4>
+                        <p>We don't teach you to memorize; we teach you to understand.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="f-icon"><i class="fas fa-chart-line"></i></div>
+                        <h4>Regular Tests & Analysis</h4>
+                        <p>Track your progress with periodic mock exams and detailed performance reports.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="f-icon"><i class="fas fa-users-viewfinder"></i></div>
+                        <h4>Individual Attention</h4>
+                        <p>Small batch sizes ensure every student gets the focus they deserve.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="f-icon"><i class="fas fa-trophy"></i></div>
+                        <h4>Proven Results</h4>
+                        <p>A track record of students excelling in boards and competitive exams consistently.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="f-icon"><i class="fas fa-rocket"></i></div>
+                        <h4>Competitive Edge</h4>
+                        <p>Advanced coaching modules specifically designed for JEE, NEET, and MHT-CET.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Courses Offered -->
+        <section id="courses" class="courses reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Our Programs</span>
+                    <h2>Courses & Programs</h2>
+                </div>
+                <div class="course-grid">
+                    <a href="#contact" class="course-card-link">
+                        <div class="course-card">
+                            <div class="course-icon"><i class="fas fa-book-open"></i></div>
+                            <h3>Foundation Courses</h3>
+                            <p>For students from <strong>Class 9th and 10th</strong>.</p>
+                            <ul>
+                                <li>Science fundamentals</li>
+                                <li>Mathematics problem-solving</li>
+                                <li>Olympiad preparation</li>
+                                <li>Concept building for future exams</li>
+                            </ul>
+                        </div>
+                    </a>
+                    <a href="#contact" class="course-card-link">
+                        <div class="course-card highlighted">
+                            <div class="course-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <h3>Board Preparation</h3>
+                            <p>For <strong>Class 11th and 12th</strong> students.</p>
+                            <ul>
+                                <li>Physics, Chemistry, Mathematics & Biology</li>
+                                <li>Focus on Board exam preparation</li>
+                                <li>Numerical practice & Theory</li>
+                                <li>Important derivations</li>
+                            </ul>
+                        </div>
+                    </a>
+                    <a href="#contact" class="course-card-link">
+                        <div class="course-card">
+                            <div class="course-icon"><i class="fas fa-medal"></i></div>
+                            <h3>Competitive Exam Prep</h3>
+                            <p>Dedicated coaching for <strong>JEE, NEET & MHT-CET</strong>.</p>
+                            <ul>
+                                <li>Weekly mock tests</li>
+                                <li>Previous year question practice</li>
+                                <li>Concept revision modules</li>
+                                <li>Performance analysis</li>
+                            </ul>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Topper's Section -->
+        <section id="toppers" class="toppers reveal">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-badge">Wall of Fame</span>
+                    <h2>Our Toppers & Achievers</h2>
+                </div>
+                <div class="topper-grid">
+                    <div class="topper-card">
+                        <div class="topper-img">
+                            <img src="topper_saurabh_white.png" alt="Topper Saurabh R. Maurya">
+                            <div class="shine"></div>
+                        </div>
+                        <div class="topper-info">
+                            <h3>Saurabh R. Maurya</h3>
+                            <p class="exam-tag">Class 12 Board: 92.5%</p>
+                            <div class="marks-grid">
+                                <div class="mark-item">
+                                    <span class="subject">Maths:</span>
+                                    <span class="score">100/100</span>
+                                </div>
+                                <div class="mark-item">
+                                    <span class="subject">Physics:</span>
+                                    <span class="score">95/100</span>
+                                </div>
+                                <div class="mark-item">
+                                    <span class="subject">Biology:</span>
+                                    <span class="score">91/100</span>
+                                </div>
+                                <div class="mark-item">
+                                    <span class="subject">Chemistry:</span>
+                                    <span class="score">84/100</span>
+                                </div>
+                            </div>
+                            <p class="testimonial">"The conceptual teaching at Brilliant Science Academy made scoring 100 in Mathematics possible. Grateful to Awanish Sir for the guidance."</p>
+                        </div>
+                    </div>
+                    <!-- Mock Topper 2 -->
+                    <div class="topper-card">
+                        <div class="topper-img">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Priya" alt="Topper Priya Singh">
+                            <div class="shine"></div>
+                        </div>
+                        <div class="topper-info">
+                            <h3>Priya Singh</h3>
+                            <p class="exam-tag">NEET: 685/720</p>
+                            <p class="testimonial">"The doubt-solving sessions were a game changer for me. Awanish Sir's methods for Physics are exceptional."</p>
+                        </div>
+                    </div>
+                    <!-- Mock Topper 3 -->
+                    <div class="topper-card">
+                        <div class="topper-img">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Ankit" alt="Topper Ankit Verma">
+                            <div class="shine"></div>
+                        </div>
+                        <div class="topper-info">
+                            <h3>Ankit Verma</h3>
+                            <p class="exam-tag">MHT-CET: 99.2 %</p>
+                            <p class="testimonial">"Regular tests and performance analysis helped me identify my weak points and improve consistently."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Legacy Section -->
+        <section id="legacy" class="legacy reveal">
+            <div class="container">
+                <div class="legacy-grid">
+                    <div class="legacy-visual">
+                        <div class="stat-box">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Years of Excellence</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Successful Toppers</span>
+                        </div>
+                    </div>
+                    <div class="legacy-text">
+                        <span class="section-badge">Our History</span>
+                        <h2>Our Legacy</h2>
+                        <p>The journey of Brilliant Science Academy is built on a foundation of hundreds of successful students and a strong academic culture. Every year, we add new achievers to our legacy, refining our teaching methods to stay at the forefront of science education.</p>
+                        <p class="legacy-tagline">"Every year, Brilliant Science Academy adds new achievers to its legacy."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Our Team / Teachers -->
+        <section id="teachers" class="teachers reveal">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-badge">Expert Mentors</span>
+                    <h2>Our Expert Faculty</h2>
+                </div>
+                <div class="faculty-grid">
+                    <div class="faculty-card principal">
+                        <div class="faculty-img">
+                            <img src="mentor_awanish.png" alt="Awanish Sir - Principal">
+                            <div class="shine"></div>
+                        </div>
+                        <div class="faculty-info">
+                            <h3>Awanish Sir</h3>
+                            <span class="designation">Founder & Lead Mentor</span>
+                            <p class="faculty-desc">A passionate science educator and expert in Mathematics and conceptual teaching. He is a dedicated mentor guiding students toward academic excellence, known for simplifying even the most difficult concepts.</p>
+                            <ul class="qualities">
+                                <li><i class="fas fa-check"></i> Conceptual Clarity</li>
+                                <li><i class="fas fa-check"></i> Personal Mentoring</li>
+                                <li><i class="fas fa-check"></i> Doubt-solving Sessions</li>
+                                <li><i class="fas fa-check"></i> Exam-oriented Preparation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Student Testimonials -->
+        <section id="testimonials" class="testimonials reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Feedback</span>
+                    <h2>Student Testimonials</h2>
+                </div>
+                <div class="testimonial-grid">
+                    <div class="testimonial-item">
+                        <p>"Brilliant Science Academy helped me improve my understanding of Physics and Chemistry. The teaching style of Awanish Sir is amazing."</p>
+                        <span class="test-author">— Class 12 Student</span>
+                    </div>
+                    <div class="testimonial-item">
+                        <p>"My child gained confidence and scored excellent marks in board exams thanks to the guidance of this academy."</p>
+                        <span class="test-author">— Proud Parent</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 9: Contact Us -->
+        <section id="contact" class="contact reveal">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Contact Us</h2>
+                        <p>Take the first step towards academic excellence. Connect with us for admission enquiries.</p>
+                        <div class="info-details">
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <strong>Academy Location:</strong>
+                                    <span>Main Branch, Science Hub, City Center</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <strong>Phone Number:</strong>
+                                    <span>+91 98765 43210</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <strong>Email Address:</strong>
+                                    <span>info@brilliantscience.edu</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="map-placeholder">
+                            <!-- In a real app, embed Google Map here -->
+                            <img src="https://social-plugins.line.me/img/whatsapp.png" style="width: 20px; display:inline;" alt="">
+                            <a href="https://wa.me/919876543210" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="contact-form-container">
+                        <form id="enquiryForm" class="glass-form">
+                            <div class="input-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="input-group">
+                                <input type="tel" placeholder="Phone Number" required>
+                            </div>
+                            <div class="input-group">
+                                <select required>
+                                    <option value="" disabled selected>Select Your Class</option>
+                                    <option value="9">Class 9th</option>
+                                    <option value="10">Class 10th</option>
+                                    <option value="11">Class 11th</option>
+                                    <option value="12">Class 12th</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <textarea placeholder="Your Message" rows="4"></textarea>
+                            </div>
+                            <button type="submit" class="btn primary full">Send Enquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 11: Call To Action -->
+        <section class="cta-section reveal">
+            <div class="cta-content container">
+                <h2>Join Brilliant Science Academy Today and Start Your Journey Toward Academic Success.</h2>
+                <div class="cta-btns">
+                    <a href="#contact" class="btn primary">Enroll Now</a>
+                    <a href="#contact" class="btn secondary">Contact Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Section 10: Login Page (Modal) -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content glass-form">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <h2>Student Portal Login</h2>
+                <p>Access study materials, test results & updates</p>
+            </div>
+            <form id="studentLoginForm">
+                <div class="input-group">
+                    <input type="text" placeholder="Student ID / Email" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn primary full">Login</button>
+                    <a href="#" class="forgot-pass">Forgot password?</a>
+                </div>
+                <div class="portal-features">
+                    <small>Features: Study materials | Test results | Announcements</small>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Section 12: Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>BRILLIANT SCIENCE ACADEMY</h3>
+                <p>Nurturing minds, building future toppers.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#toppers">Toppers</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Courses</h4>
+                <ul>
+                    <li><a href="#courses">Foundation</a></li>
+                    <li><a href="#courses">Boards Prep</a></li>
+                    <li><a href="#courses">JEE / NEET</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact Details</h4>
+                <p>Phone: +91 98765 43210</p>
+                <p>Email: info@brilliantscience.edu</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Brilliant Science Academy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
